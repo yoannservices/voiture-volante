@@ -1,6 +1,6 @@
 # Voiture volante
 
-Version : 1.0.0 (2026-12-25)
+Version : 1.0.1 (2026-12-25)
 
 > Ancien nom : Tesla Roadster (renommé en passe 2 de la DA, 2026-12-02).
 
@@ -44,10 +44,10 @@ Simulateur de supercar électrique en 3D dans le navigateur : ville procédurale
 Ouvrez `index.html` dans un navigateur récent (Three.js est chargé depuis un CDN, une connexion internet est nécessaire), ou servez le dossier `public/web/` :
 
 ```bash
-npx --yes http-server . -p 5180 -c-1 -o
+python -m http.server 8000
 ```
 
-puis http://localhost:5180/loisirs/voiture-volante/
+puis http://localhost:8000/loisirs/voiture-volante/
 
 ## Fiche technique
 
